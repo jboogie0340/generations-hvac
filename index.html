@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Generations HVAC | Heating & Cooling | Cedar Park, TX</title>
+<style>
+  :root { --dark: #0f1923; --sky: #0ea5e9; --gray: #4b5563; --light: #f0f9ff; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; }
+  nav { background: var(--dark); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+  .logo { color: #fff; font-size: 1.2rem; font-weight: 900; letter-spacing: 1px; }
+  .logo span { color: var(--sky); }
+  nav ul { list-style: none; display: flex; gap: 2rem; }
+  nav a { color: #99aab5; font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+  nav a:hover { color: var(--sky); }
+  .ncta { background: var(--sky); color: #fff !important; padding: 0.45rem 1.2rem; border-radius: 4px; }
+  .hero { background: linear-gradient(155deg, #060c14 0%, var(--dark) 60%, #0a1f38 100%); color: #fff; padding: 6rem 2rem 5rem; text-align: center; }
+  .hero-tag { display: inline-block; background: rgba(14,165,233,0.15); border: 1px solid var(--sky); color: var(--sky); padding: 0.35rem 1.1rem; border-radius: 20px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 1.5rem; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900; line-height: 1.15; margin-bottom: 1.2rem; }
+  .hero h1 span { color: var(--sky); }
+  .hero p { color: #8fa8bb; font-size: 1.1rem; max-width: 620px; margin: 0 auto 2.5rem; line-height: 1.75; }
+  .hbtns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn-s { background: var(--sky); color: #fff; padding: 0.9rem 2rem; border-radius: 5px; font-weight: 700; text-decoration: none; }
+  .btn-ol { border: 2px solid rgba(255,255,255,0.2); color: #fff; padding: 0.9rem 2rem; border-radius: 5px; font-weight: 600; text-decoration: none; }
+  .stats { background: var(--sky); display: flex; justify-content: center; gap: 4rem; padding: 1.5rem; flex-wrap: wrap; color: #fff; }
+  .stat-n { font-size: 1.7rem; font-weight: 900; text-align: center; }
+  .stat-l { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.88; text-align: center; }
+  section { padding: 5rem 2rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .stag { color: var(--sky); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 0.4rem; }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 900; color: var(--dark); margin-bottom: 0.8rem; }
+  .sub { color: var(--gray); line-height: 1.7; margin-bottom: 3rem; max-width: 600px; }
+  .sbg { background: var(--light); }
+  .sg { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem; }
+  .sc { background: #fff; border-radius: 10px; padding: 2rem; border-top: 4px solid var(--sky); box-shadow: 0 2px 14px rgba(0,0,0,0.06); }
+  .sc-icon { font-size: 2.5rem; margin-bottom: 0.8rem; }
+  .sc h3 { color: var(--dark); font-size: 1.05rem; margin-bottom: 0.5rem; }
+  .sc p { color: var(--gray); font-size: 0.9rem; line-height: 1.6; }
+  .form-bg { background: #fff; }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  .fi p { color: var(--gray); line-height: 1.7; margin-top: 1rem; }
+  .fi-facts { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.8rem; }
+  .fi-fact { color: var(--gray); font-size: 0.92rem; display: flex; gap: 0.6rem; }
+  .fi-fact::before { content: '→'; color: var(--sky); font-weight: 700; flex-shrink: 0; }
+  form { background: var(--light); border-radius: 12px; padding: 2.5rem; }
+  form h3 { color: var(--dark); margin-bottom: 1.5rem; }
+  .fg { margin-bottom: 1rem; }
+  .fg label { display: block; font-size: 0.8rem; font-weight: 700; color: var(--gray); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.35rem; }
+  .fg input, .fg select, .fg textarea { width: 100%; border: 1.5px solid #cdd; border-radius: 6px; padding: 0.7rem 0.9rem; font-size: 0.95rem; background: #fff; outline: none; transition: border-color 0.2s; }
+  .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--sky); }
+  .fg textarea { height: 85px; resize: vertical; }
+  form button { width: 100%; background: var(--sky); color: #fff; border: none; padding: 0.95rem; border-radius: 6px; font-size: 1rem; font-weight: 700; cursor: pointer; }
+  footer { background: #04090f; color: #5a7080; padding: 2.5rem 2rem; text-align: center; font-size: 0.85rem; }
+  footer strong { color: #7dd3fc; }
+  @media(max-width:768px){ nav ul{display:none;} .form-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">GENERATIONS <span>HVAC</span></div>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact" class="ncta">Get a Quote</a></li>
+  </ul>
+</nav>
+<section class="hero">
+  <div class="hero-tag">Heating & Cooling — Cedar Park, TX</div>
+  <h1>Austin Area HVAC.<br><span>Built on Generations of Trust.</span></h1>
+  <p>Generations HVAC is a Cedar Park-based heating and cooling contractor serving residential and commercial clients throughout the Austin area. Family-operated, professionally equipped, and built to keep you comfortable.</p>
+  <div class="hbtns">
+    <a href="#contact" class="btn-s">Get a Quote</a>
+    <a href="#services" class="btn-ol">Our Services</a>
+  </div>
+</section>
+<div class="stats">
+  <div><div class="stat-n">$1M–5M</div><div class="stat-l">Annual Revenue</div></div>
+  <div><div class="stat-n">Cedar Park</div><div class="stat-l">TX Based</div></div>
+  <div><div class="stat-n">Austin Area</div><div class="stat-l">Coverage</div></div>
+  <div><div class="stat-n">Licensed</div><div class="stat-l">& Insured</div></div>
+</div>
+<section class="sbg" id="services">
+  <div class="container">
+    <div class="stag">What We Do</div>
+    <h2>HVAC Services</h2>
+    <p class="sub">Generations HVAC delivers expert heating and cooling services for Austin-area homeowners and businesses.</p>
+    <div class="sg">
+      <div class="sc"><div class="sc-icon">❄️</div><h3>AC Installation</h3><p>New air conditioning system installation and replacement — correctly sized and professionally installed.</p></div>
+      <div class="sc"><div class="sc-icon">🔧</div><h3>AC Repair</h3><p>Fast air conditioning diagnosis and repair to restore your comfort when you need it most.</p></div>
+      <div class="sc"><div class="sc-icon">🔥</div><h3>Heating Systems</h3><p>Furnace and heat pump installation, service, and repair for Central Texas winters.</p></div>
+      <div class="sc"><div class="sc-icon">🛠️</div><h3>Preventive Maintenance</h3><p>Seasonal tune-ups and maintenance to extend equipment life and maintain efficiency.</p></div>
+    </div>
+  </div>
+</section>
+<section class="form-bg" id="contact">
+  <div class="container">
+    <div class="form-grid">
+      <div class="fi">
+        <div class="stag">Contact Us</div>
+        <h2>Request HVAC Service</h2>
+        <p>Contact Generations HVAC for a free estimate on heating or cooling service in Cedar Park or the Austin area.</p>
+        <div class="fi-facts">
+          <div class="fi-fact">Headquarters: Cedar Park, Texas</div>
+          <div class="fi-fact">Serving Austin and surrounding areas</div>
+          <div class="fi-fact">Residential and commercial HVAC</div>
+          <div class="fi-fact">Licensed, bonded & insured</div>
+        </div>
+      </div>
+      <form onsubmit="handleSubmit(event)">
+        <h3>Get a Quote</h3>
+        <div class="fg"><label>Name</label><input type="text" placeholder="Your full name" required></div>
+        <div class="fg"><label>Address</label><input type="text" placeholder="Service address"></div>
+        <div class="fg"><label>Phone</label><input type="tel" placeholder="(512) 555-0100" required></div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="you@email.com"></div>
+        <div class="fg"><label>Service Needed</label>
+          <select>
+            <option>AC Installation</option>
+            <option>AC Repair</option>
+            <option>Heating Service</option>
+            <option>Preventive Maintenance</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="fg"><label>Details</label><textarea placeholder="System type, age, issue description..."></textarea></div>
+        <button type="submit">Request Service →</button>
+      </form>
+    </div>
+  </div>
+</section>
+<footer>
+  <strong>GENERATIONS HVAC</strong><br>
+  Cedar Park, Texas &nbsp;|&nbsp; Heating & Cooling Services<br><br>
+  <span style="opacity:0.4">© 2026 Generations HVAC. All rights reserved.</span>
+</footer>
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('button');
+  btn.textContent = '✓ Request Sent!';
+  btn.style.background = '#0369a1';
+  btn.disabled = true;
+}
+</script>
+</body>
+</html>
